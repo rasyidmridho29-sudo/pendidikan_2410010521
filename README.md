@@ -1,6 +1,6 @@
 # Aplikasi Desktop Sistem Informasi Akademik
 
-Tugas PBO 2 — 2410010521
+Tugas PBO 2 — Muhammad Rasyid Ridho 2410010521
 
 Aplikasi desktop Java (NetBeans) yang terhubung ke database MySQL. Tampilan awal menampilkan informasi
 kelas, mata pelajaran, dan tenaga kependidikan tanpa login. Setelah login, menu menyesuaikan hak akses:
