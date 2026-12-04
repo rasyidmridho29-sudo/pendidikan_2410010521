@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JPanelFormInfo">
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+  </AuxValues>
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" alignment="0" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+          <EmptySpace min="-2" pref="24" max="-2" attributes="0"/>
+          <Group type="103" alignment="0" groupAlignment="0" attributes="0">
+            <Component id="jLabelJudul" alignment="0" min="-2" max="-2" attributes="0"/>
+            <Component id="jLabelInfo" alignment="0" min="-2" max="-2" attributes="0"/>
+            <Group type="102" alignment="0" attributes="0">
+              <Group type="103" alignment="0" groupAlignment="0" attributes="0">
+                <Component id="lblId" alignment="0" min="-2" max="-2" attributes="0"/>
+                <Component id="lblNominal" alignment="0" min="-2" max="-2" attributes="0"/>
+                <Component id="lblIdSiswa" alignment="0" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+              <Group type="103" alignment="0" groupAlignment="0" attributes="0">
+                <Component id="txtId" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
+                <Component id="txtNominal" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
+                <Component id="cmbIdSiswa" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace min="-2" pref="28" max="-2" attributes="0"/>
+              <Group type="103" alignment="0" groupAlignment="0" attributes="0">
+                <Component id="lblJenisPembayaran" alignment="0" min="-2" max="-2" attributes="0"/>
+                <Component id="lblTanggal" alignment="0" min="-2" max="-2" attributes="0"/>
+                <Component id="lblIdTekep" alignment="0" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+              <Group type="103" alignment="0" groupAlignment="0" attributes="0">
+                <Component id="cmbJenisPembayaran" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
+                <Component id="txtTanggal" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
+                <Component id="cmbIdTekep" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
+              </Group>
+            </Group>
+            <Group type="102" alignment="0" attributes="0">
+              <Component id="btnSimpan" alignment="0" min="-2" max="-2" attributes="0"/>
+              <EmptySpace min="-2" pref="8" max="-2" attributes="0"/>
+              <Component id="btnUbah" alignment="0" min="-2" max="-2" attributes="0"/>
+              <EmptySpace min="-2" pref="8" max="-2" attributes="0"/>
+              <Component id="btnHapus" alignment="0" min="-2" max="-2" attributes="0"/>
+              <EmptySpace min="-2" pref="8" max="-2" attributes="0"/>
+              <Component id="btnBersih" alignment="0" min="-2" max="-2" attributes="0"/>
+              <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+              <Component id="lblStatus" alignment="0" min="-2" max="-2" attributes="0"/>
+            </Group>
+            <Component id="jScrollPane1" alignment="0" pref="560" max="32767" attributes="0"/>
+          </Group>
+          <EmptySpace min="-2" pref="24" max="-2" attributes="0"/>
+        </Group>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" alignment="0" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+          <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
+          <Component id="jLabelJudul" alignment="0" min="-2" max="-2" attributes="0"/>
+          <EmptySpace min="-2" pref="4" max="-2" attributes="0"/>
+          <Component id="jLabelInfo" alignment="0" min="-2" max="-2" attributes="0"/>
+          <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+          <Group type="103" alignment="0" groupAlignment="3" attributes="0">
+            <Component id="lblId" alignment="3" min="-2" max="-2" attributes="0"/>
+            <Component id="txtId" alignment="3" min="-2" max="-2" attributes="0"/>
+            <Component id="lblJenisPembayaran" alignment="3" min="-2" max="-2" attributes="0"/>
+            <Component id="cmbJenisPembayaran" alignment="3" min="-2" max="-2" attributes="0"/>
+          </Group>
+          <EmptySpace min="-2" pref="8" max="-2" attributes="0"/>
+          <Group type="103" alignment="0" groupAlignment="3" attributes="0">
+            <Component id="lblNominal" alignment="3" min="-2" max="-2" attributes="0"/>
+            <Component id="txtNominal" alignment="3" min="-2" max="-2" attributes="0"/>
+            <Component id="lblTanggal" alignment="3" min="-2" max="-2" attributes="0"/>
+            <Component id="txtTanggal" alignment="3" min="-2" max="-2" attributes="0"/>
+          </Group>
+          <EmptySpace min="-2" pref="8" max="-2" attributes="0"/>
+          <Group type="103" alignment="0" groupAlignment="3" attributes="0">
+            <Component id="lblIdSiswa" alignment="3" min="-2" max="-2" attributes="0"/>
+            <Component id="cmbIdSiswa" alignment="3" min="-2" max="-2" attributes="0"/>
+            <Component id="lblIdTekep" alignment="3" min="-2" max="-2" attributes="0"/>
+            <Component id="cmbIdTekep" alignment="3" min="-2" max="-2" attributes="0"/>
+          </Group>
+          <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+          <Group type="103" alignment="0" groupAlignment="3" attributes="0">
+            <Component id="btnSimpan" alignment="3" min="-2" max="-2" attributes="0"/>
+            <Component id="btnUbah" alignment="3" min="-2" max="-2" attributes="0"/>
+            <Component id="btnHapus" alignment="3" min="-2" max="-2" attributes="0"/>
+            <Component id="btnBersih" alignment="3" min="-2" max="-2" attributes="0"/>
+            <Component id="lblStatus" alignment="3" min="-2" max="-2" attributes="0"/>
+          </Group>
+          <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+          <Component id="jScrollPane1" alignment="0" pref="200" max="32767" attributes="0"/>
+          <EmptySpace min="-2" pref="24" max="-2" attributes="0"/>
+        </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="jLabelJudul">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="18" style="1"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Data Pembayaran"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabelInfo">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Catat pembayaran siswa (SPP dan lainnya). Tanggal berformat yyyy-MM-dd, nominal berupa angka tanpa titik."/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblId">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="ID"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtId">
+      <Properties>
+        <Property name="editable" type="boolean" value="false"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblJenisPembayaran">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Jenis Pembayaran"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JComboBox" name="cmbJenisPembayaran">
+      <Properties>
+        <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+          <StringArray count="5">
+            <StringItem index="0" value="SPP"/>
+            <StringItem index="1" value="Uang Gedung"/>
+            <StringItem index="2" value="Seragam"/>
+            <StringItem index="3" value="Buku"/>
+            <StringItem index="4" value="Kegiatan"/>
+          </StringArray>
+        </Property>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+      </AuxValues>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblNominal">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Nominal"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtNominal"/>
+    <Component class="javax.swing.JLabel" name="lblTanggal">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Tanggal"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtTanggal"/>
+    <Component class="javax.swing.JLabel" name="lblIdSiswa">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Siswa"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JComboBox" name="cmbIdSiswa">
+      <Properties>
+        <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+          <StringArray count="0">
+          </StringArray>
+        </Property>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+      </AuxValues>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblIdTekep">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Petugas"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JComboBox" name="cmbIdTekep">
+      <Properties>
+        <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+          <StringArray count="0">
+          </StringArray>
+        </Property>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+      </AuxValues>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnSimpan">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Simpan"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnSimpanActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnUbah">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Ubah"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnUbahActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnHapus">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Hapus"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnHapusActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnBersih">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Bersih"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnBersihActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblStatus">
+      <Properties>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="32" green="7d" red="2e" type="rgb"/>
+        </Property>
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="jScrollPane1">
+      <AuxValues>
+        <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+      </AuxValues>
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+      <SubComponents>
+        <Component class="javax.swing.JTable" name="tblPembayaran">
+          <Events>
+            <EventHandler event="mouseClicked" listener="java.awt.event.MouseListener" parameters="java.awt.event.MouseEvent" handler="tblPembayaranMouseClicked"/>
+          </Events>
+        </Component>
+      </SubComponents>
+    </Container>
+  </SubComponents>
+</Form>
